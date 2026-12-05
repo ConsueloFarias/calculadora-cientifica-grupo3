@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -56,6 +56,15 @@ def list_functions() -> dict:
         "constants": CONSTANTS,
         "operators": ["+", "-", "*", "/", "%", "^", "!", "( )"],
     }
+
+
+@app.middleware("http")
+async def no_cache_ui(request: Request, call_next):
+    """Evita que el navegador use una versión vieja de la UI tras actualizarla."""
+    response = await call_next(request)
+    if not request.url.path.startswith("/api"):
+        response.headers["Cache-Control"] = "no-cache"
+    return response
 
 
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")

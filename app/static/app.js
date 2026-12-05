@@ -67,7 +67,10 @@
     previewTimer = setTimeout(async () => {
       try {
         const result = await callApi(expression);
-        if (!justEvaluated && exprEl.value.trim() === expression) showResult(format(result), "preview");
+        if (!justEvaluated && exprEl.value.trim() === expression) {
+          showResult(format(result), "preview");
+          updateAngle(expression, result);
+        }
       } catch { /* expresión incompleta: se ignora */ }
     }, 250);
   }
