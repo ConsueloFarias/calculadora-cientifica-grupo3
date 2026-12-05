@@ -16,6 +16,9 @@
   --border: #cfe3de;
   --shadow: 0 10px 30px rgba(15, 118, 110, 0.12);
   --error: #b42318;
+  --glow-1: rgba(20, 184, 166, 0.45);
+  --glow-2: rgba(251, 191, 36, 0.40);
+  --bg-2: #c9e7e0;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -37,6 +40,9 @@
     --border: #223a35;
     --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
     --error: #fca5a5;
+    --glow-1: rgba(20, 184, 166, 0.28);
+    --glow-2: rgba(251, 191, 36, 0.16);
+    --bg-2: #06100e;
   }
 }
 
@@ -45,7 +51,12 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--bg);
+  background:
+    radial-gradient(circle at 12% 18%, var(--glow-1), transparent 45%),
+    radial-gradient(circle at 88% 85%, var(--glow-2), transparent 45%),
+    linear-gradient(135deg, var(--bg), var(--bg-2));
+  background-color: var(--bg);
+  background-attachment: fixed;
   color: var(--text);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   display: grid;
