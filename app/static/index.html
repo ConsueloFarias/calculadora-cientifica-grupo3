@@ -72,6 +72,25 @@
       </div>
     </section>
 
+    <section class="angle" aria-label="Gráfica del ángulo">
+      <h2>Ángulo</h2>
+      <div class="angle__body">
+        <svg id="angle-pie" class="angle__pie" viewBox="0 0 120 120" role="img" aria-label="Sin ángulo">
+          <circle cx="60" cy="60" r="52" class="angle__base" />
+          <path id="angle-slice" class="angle__slice" d="" />
+          <line x1="60" y1="60" x2="112" y2="60" class="angle__axis" />
+          <circle cx="60" cy="60" r="3" class="angle__center" />
+        </svg>
+        <dl class="angle__info">
+          <div><dt>Grados</dt><dd id="angle-deg">—</dd></div>
+          <div><dt>Radianes</dt><dd id="angle-rad">—</dd></div>
+          <div><dt>En π</dt><dd id="angle-pi">—</dd></div>
+          <div><dt>Del círculo</dt><dd id="angle-pct">—</dd></div>
+        </dl>
+      </div>
+      <p id="angle-note" class="angle__note">Calcula algo (ej. sin(30)) para ver su ángulo.</p>
+    </section>
+
     <aside class="history" aria-label="Historial">
       <div class="history__head">
         <h2>Historial</h2>

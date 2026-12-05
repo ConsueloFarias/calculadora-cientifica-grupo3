@@ -14,6 +14,8 @@ construida con **FastAPI**, servida con **Uvicorn** y empaquetada con **Dockerfi
 | Uvicorn | `uvicorn app.main:app` |
 | Dockerfile | `Dockerfile` |
 
+**Extra:** panel *Ángulo* con gráfica de torta que dibuja el ángulo de cada cálculo (grados, radianes, fracción de π y % del círculo).
+
 ## Estructura
 
 ```
