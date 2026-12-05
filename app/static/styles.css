@@ -66,15 +66,15 @@ body {
 
 .layout {
   display: grid;
-  grid-template-columns: minmax(0, 440px) minmax(0, 280px);
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   width: 100%;
-  max-width: 760px;
+  max-width: 460px;
 }
 
 .calc, .history {
   background: var(--panel);
-  border: 1px solid var(--border);
+  border: 5px double #000;
   border-radius: 18px;
   box-shadow: var(--shadow);
   padding: 18px;
@@ -164,7 +164,7 @@ h2 { font-size: 0.95rem; margin: 0; font-weight: 600; }
 .history { display: flex; flex-direction: column; }
 .history__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
 .link { border: 0; background: none; color: var(--accent); cursor: pointer; font: inherit; font-size: 0.85rem; }
-.history__list { list-style: none; margin: 0; padding: 0; overflow-y: auto; max-height: 420px; flex: 1; }
+.history__list { list-style: none; margin: 0; padding: 0; overflow-y: auto; max-height: 220px; flex: 1; }
 .history__item {
   padding: 8px 10px; border-radius: 10px; cursor: pointer; text-align: right;
 }
