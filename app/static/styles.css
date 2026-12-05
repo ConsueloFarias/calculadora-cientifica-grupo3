@@ -1,39 +1,42 @@
 :root {
-  --bg: #eef1f6;
+  --bg: #e6f2ef;
   --panel: #ffffff;
-  --text: #1c2230;
-  --muted: #6b7486;
-  --key: #f4f6fa;
-  --key-hover: #e6eaf2;
-  --fn: #e8eefc;
-  --fn-text: #2f55c8;
-  --op: #eceff5;
-  --warn: #fde8e8;
-  --warn-text: #c0392b;
-  --accent: #3366ff;
+  --text: #12302b;
+  --muted: #5c7a74;
+  --key: #f1f7f5;
+  --key-hover: #ddece8;
+  --fn: #d9f0ea;
+  --fn-text: #0b6157;
+  --op: #fdf1dc;
+  --op-text: #8a4b00;
+  --warn: #fde4e1;
+  --warn-text: #b42318;
+  --accent: #0f766e;
   --accent-text: #ffffff;
-  --border: #dde2ec;
-  --shadow: 0 10px 30px rgba(28, 34, 48, 0.08);
-  --error: #c0392b;
+  --border: #cfe3de;
+  --shadow: 0 10px 30px rgba(15, 118, 110, 0.12);
+  --error: #b42318;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #11141b;
-    --panel: #1a1f29;
-    --text: #e7eaf1;
-    --muted: #8b93a6;
-    --key: #242a36;
-    --key-hover: #2e3544;
-    --fn: #1f2a44;
-    --fn-text: #8fb0ff;
-    --op: #262c39;
-    --warn: #3a2226;
-    --warn-text: #ff8a80;
-    --accent: #4d7cff;
-    --border: #2b3240;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-    --error: #ff8a80;
+    --bg: #0b1715;
+    --panel: #12221f;
+    --text: #e3f2ee;
+    --muted: #87a8a1;
+    --key: #1a2e2a;
+    --key-hover: #233b36;
+    --fn: #133a34;
+    --fn-text: #5eead4;
+    --op: #3a2c12;
+    --op-text: #fbbf24;
+    --warn: #3d1f1c;
+    --warn-text: #fca5a5;
+    --accent: #14b8a6;
+    --accent-text: #04201d;
+    --border: #223a35;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    --error: #fca5a5;
   }
 }
 
@@ -138,7 +141,7 @@ h2 { font-size: 0.95rem; margin: 0; font-weight: 600; }
   outline: 2px solid var(--accent); outline-offset: 2px;
 }
 .k--fn { background: var(--fn); color: var(--fn-text); font-size: 0.92rem; }
-.k--op { background: var(--op); }
+.k--op { background: var(--op); color: var(--op-text); font-weight: 600; }
 .k--warn { background: var(--warn); color: var(--warn-text); font-weight: 600; }
 .k--eq {
   background: var(--accent); color: var(--accent-text);
