@@ -176,7 +176,7 @@ class _Evaluator:
         if isinstance(node, ast.Constant):
             if isinstance(node.value, bool) or not isinstance(node.value, (int, float)):
                 raise CalculationError("Solo se permiten números")
-            return node.value
+            return float(node.value)
 
         if isinstance(node, ast.Name):
             if node.id in self.names:
